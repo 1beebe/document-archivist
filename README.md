@@ -72,7 +72,7 @@ When an email with subject "006" and a PDF attachment is processed:
 
 ## Limitations
 
-- **Document Types**: Currently only processes PDF attachments
+- **Document Types**: Text cleanup works on PDFs only; photos are filed but not read
 - **Authentication**: Requires Google Workspace integration and permissions
 - **Security**: Only processes emails from approved senders
 - **Document ID**: Uses email subject as document ID, requiring consistent subject line formatting
